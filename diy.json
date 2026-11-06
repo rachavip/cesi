@@ -448,6 +448,22 @@
         "priority": 56
     },
     {
+        "id": "iqiyi",
+        "name": "爱奇艺",
+        "baseUrl": "https://iqiyizyapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 57
+    },
+    {
+        "id": "haohua",
+        "name": "豪华",
+        "baseUrl": "https://hhzyapi.com/api.php/provide/vod",
+        "group": "normal",
+        "enabled": true,
+        "priority": 58
+    },
+    {
         "id": "leba",
         "name": "乐播",
         "baseUrl": "https://lbapi9.com/api.php/provide/vod",
